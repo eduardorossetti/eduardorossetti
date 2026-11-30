@@ -8,7 +8,7 @@ The project I am most proud of: as the main developer of a payout platform handl
 
 - **[ORM performance on PostgreSQL](https://github.com/eduardorossetti/orm-benchmark)**: research comparing raw SQL, Drizzle and Prisma on SELECT queries, with k6 load tests (1, 10 and 100 users) and EXPLAIN ANALYZE. Drizzle stays close to raw SQL; Prisma is up to 14× slower under load. Master's course paper at Unesp.
 - **[Otis Pay](https://conheca.otiscobrancas.com.br)**: multi-tenant SaaS for recurring card sales, with payment gateway integration, e-signed contracts, commissions, PostgreSQL Row Level Security and an LLM assistant with tool calling. In production; client code in a private repository.
-- **Institutional website and CMS**: website in 7 languages and admin panel with Next.js and Supabase. In production; client code in a private repository.
+- **[Institutional website and CMS](https://www.clarissasmarilia.com.br)**: website in 7 languages and admin panel with Next.js and Supabase. In production; client code in a private repository.
 
 More on my portfolio: **[portfolio.ersmsoftware.com.br/en](https://portfolio.ersmsoftware.com.br/en/)**
 
