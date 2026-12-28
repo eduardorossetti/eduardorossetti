@@ -1,8 +1,8 @@
 ### Hi, I'm Eduardo 👋
 
-Full Stack Software Engineer working with TypeScript, Node.js, React and Next.js. I spent three years building production systems for B2B and B2C products, and today I build custom systems for clients, from specification to production.
+Full-stack software engineer specializing in TypeScript, Node.js, React, and Next.js, with 4+ years of programming experience, including 3 years building production systems for B2B and B2C companies. I also work with Fastify, PostgreSQL, Redis, BullMQ, Docker, AWS, Terraform, and React Native.
 
-The project I am most proud of: as the main developer of a payout platform handling about 1 million transactions per day, I stopped lost and duplicated transactions by redesigning the queue (BullMQ/Redis), adding deduplication and locks in PostgreSQL, and recovering more than 170,000 records.
+I build systems where errors cost money: high-volume payment processing, integrations with payment gateways and government systems, and migrations of legacy applications to a modern TypeScript stack, owning the work from requirements to production. I also use AI in products, with LLM assistants and computer vision services, and in development, through spec-driven development, TDD, and a review of every delivery.
 
 ## 🚀 Featured projects
 
